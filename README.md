@@ -15,5 +15,5 @@ Here are some ideas to get you started:
 
 <div align="center">
   <p>Visitor Count:</p>
-  <img src="https://profile-counter.glitch.me/EricaAbbington/count.svg" alt="Visitor Count"/>
+  ![](https:///komarev.com/ghpvc/?username=EricaAbbington)
 </div>
