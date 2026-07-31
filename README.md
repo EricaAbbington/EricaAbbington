@@ -14,6 +14,7 @@ Here are some ideas to get you started:
 -->
 
 <div align="center">
+  <img src="https://github.com/EricaAbbington/EricaAbbington/blob/main/ChatGPT Image Jul 31, 2026, 12_27_48 PM.png" alt="Banner of a developer sitting in front of 4 monitors."/>
   <p>Visitor Count:</p>
   
   ![](https://komarev.com/ghpvc/?username=EricaAbbington&color=c49af5)
