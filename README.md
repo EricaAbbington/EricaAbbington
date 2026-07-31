@@ -20,7 +20,7 @@ Here are some ideas to get you started:
 
   <img src="https://github.com/EricaAbbington/EricaAbbington/blob/main/ChatGPT Image Jul 31, 2026, 12_27_48 PM.png" alt="Banner of a developer sitting in front of 4 monitors."/>
 
-  <h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Inter&size=48&center=true&vCenter=true&width=500&height=70&color=c49af5&duration=4000&lines=I'm+Erica+Abbington!;" />
-</h1>
+  <h1 align="center" color="c49af5">
+    Welcome To My Page!
+  </h1>
 </div>
