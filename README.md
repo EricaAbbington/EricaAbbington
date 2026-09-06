@@ -23,4 +23,7 @@ Here are some ideas to get you started:
   <h1 align="center" color="c49af5">
     Welcome To My Page!
   </h1>
+
+  <h2>Projects</h2>
+  <h4>Hey ya'll, I'll be posting my upcoming projects here as I work on them, stay on the lookout!</h4>
 </div>
